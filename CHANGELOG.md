@@ -1,3 +1,10 @@
+## [2.0.24](https://github.com/eik-lib/eslint-config/compare/v2.0.23...v2.0.24) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.15.1 ([#108](https://github.com/eik-lib/eslint-config/issues/108)) ([3779647](https://github.com/eik-lib/eslint-config/commit/3779647a862c4df253223f934fd0799980c37b9e))
+
 ## [2.0.23](https://github.com/eik-lib/eslint-config/compare/v2.0.22...v2.0.23) (2026-12-09)
 
 
