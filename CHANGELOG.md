@@ -1,3 +1,10 @@
+## [2.0.25](https://github.com/eik-lib/eslint-config/compare/v2.0.24...v2.0.25) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.3.0 ([#109](https://github.com/eik-lib/eslint-config/issues/109)) ([89f006b](https://github.com/eik-lib/eslint-config/commit/89f006bb316cff42be0682ce435ae2b545186d3f))
+
 ## [2.0.24](https://github.com/eik-lib/eslint-config/compare/v2.0.23...v2.0.24) (2026-12-22)
 
 
